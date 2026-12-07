@@ -1,0 +1,27 @@
+#:schema https://raw.githubusercontent.com/usebach/bach-installer/main/schema/bach.schema.json
+
+[app]
+name = "wd"
+id = "wd"
+version = "0.1.0"
+publisher = "Ryan Stubbs"
+website = "https://ryanstubbs.co.uk/projects"
+description = "Warp directory for Windows: save directories and jump to them with a short name."
+executable = "wd.exe"
+icon = "wd.ico"
+
+[files]
+source = "dist/app"
+exclude = ["*.pdb"]
+
+[installer]
+output = "dist/wd-Setup-{version}.exe"
+folder = "wd"
+change_folder = false
+add_to_path = "always"
+desktop_shortcut = "never"
+start_menu_shortcut = "never"
+open_button = false
+style = "mono"
+logo = "wd.png"
+logo_height = 96
