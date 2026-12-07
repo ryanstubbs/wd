@@ -1,3 +1,4 @@
 [tools]
 rust = "latest"
 just = "latest"
+upx = "latest"

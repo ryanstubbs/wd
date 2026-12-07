@@ -54,10 +54,10 @@ putting the folder on `PATH` is enough.
 
 ## Build
 
-Prerequisites: Rust (the included `mise.toml` pins it) and
-[just](https://github.com/casey/just). [UPX](https://upx.github.io/) is needed
-for `just dist` and `just installer`; [Bach](https://usebach.app/docs) is needed
-for `just installer`.
+Prerequisites: [Rust](https://www.rust-lang.org/), [just](https://just.systems), [UPX](https://upx.github.io/), [Bach](https://usebach.app/docs).
+
+All dependencies except for [Bach](https://usebach.app/docs) are pinned in the `mise.toml` file
+and can be installed using [mise](https://mise.jdx.dev/) using the command `mise install`.
 
 ```powershell
 just build      # cargo build --release
@@ -72,6 +72,12 @@ just installer  # dist: build the Bach Setup.exe
 ## Install
 
 ### Windows installer (Bach)
+
+Installation uses Bach to create a Windows installer. To get started, you can
+install the Bach CLI via a package manager or installer script/binary across
+most platforms using the instructions at [https://usebach.app/docs/installation](https://usebach.app/docs/installation).
+
+#### Build the installer
 
 ```powershell
 just installer
