@@ -16,6 +16,8 @@ $exe = $env:WD_EXE
 if ([string]::IsNullOrEmpty($exe)) {
     $candidates = @(
         (Join-Path $PSScriptRoot 'wd.exe'),
+        (Join-Path $PSScriptRoot 'target\x86_64-pc-windows-msvc\release\wd.exe'),
+        (Join-Path $PSScriptRoot 'target\x86_64-pc-windows-gnu\release\wd.exe'),
         (Join-Path $PSScriptRoot 'target\release\wd.exe'),
         (Join-Path $PSScriptRoot 'target\debug\wd.exe')
     )
